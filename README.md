@@ -164,4 +164,4 @@ This project is open source and available under the MIT License.
 
 ## Note
 
-This is for learning. Don't treat any of this as actual gambling advice. The simulator demonstrates why betting systems don't work—not because they're flawed implementations, but because the math doesn't allow them to beat the house. Gamble responsibly, if at all.
+This is for learning. Don't treat any of this as actual gambling advice. The simulator demonstrates why betting systems don't work not because they're flawed implementations, but because the math doesn't allow them to beat the house. Gamble responsibly, if at all.
